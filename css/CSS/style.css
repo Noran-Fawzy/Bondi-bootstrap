@@ -1,0 +1,362 @@
+/* Selector {
+    Property: Value;
+    PropertyTwo: Value;
+} */
+
+/* This is a Comment...
+  1-CSS= Cascade Style Sheet: Ship + Building + Skeleton
+  2-identifiers:
+              -class لو عاوز اكتب  هحط قبل الكلاس نقطة
+              -id بحط #
+              - مينفعش ابدأ برقم بعد النقطة او اي حاجة غير الحروف
+              - ^ -> derma(start with)
+              - $ -> derma(end with)
+  3-background=
+               -color
+               -rgb= "Red Green Blue"  وكثافتهم
+                   Alpha Channel=  الشفافية الرقم المقسوم
+                   color hex code= #ff0000
+               -repeat =بتكرر لصورة بتاعتي
+               -no-repeat= مبيكررش الصورة
+               -repeat-x= تكرار رأسي
+               -repeat-y= تكرار أفقي
+               -attachement=  
+                     scroll= وانا بسكرول كدا الصورة بتظهر معايا اكنها بتجري
+                     fixed= وانا بسكرول الصورة ثابتة
+               -position= مكان الصورة
+                      top,centre,bottom,left,right,px
+               -size=
+                      auto= هيجيب الصورة في مكانها عادي
+                      cover= بيظهرلي الصورة كاملة مالية المحتوى كله , ممكن تقطع منها حتة
+                      contian= الصورة بتظهر كلها والالوان اللي تحت كمان , مبتتقطعش منها حتة
+  4-margin=الهوامش الي برا , بيقبل نيجيتف و نسبة مئوية-
+  5- width= لما اعوز اوسط العناصر بحط قيمة نسبة مئوية للعنصر
+  6-Border= الحواف حوالين العنصر
+            -width= الحجم بالبيكسل
+            -style= شكله
+            -color= اللون
+            -width, style, color= الكود المختصر
+  7-padding=  اللي جوا, الهوامش اللي حوالين الكلام-
+                   بنمشي مع عقارب الساعة-
+                   Top, Right, Bottom, left
+                 وبيقبل نسبة مئوية ومش بيقبل نيجيتف  px بيقبل-
+  8-outline= marginالحواف اللي برا ال 
+  9-Display:
+            1-Block= div
+                        -take full width if no width
+                        -add line break لو انا كاتبة كذا سطر مش هيبقو لازقين في بعض هيبقو تحت بعض
+                        -respect padding, margine, width, height
+           2-Inline= span
+                        -Don't respect width, height    
+                        -respect padding, margin [just left, right]
+                        -Don't add line break بيلزق الكلمات في بعض مبينزلش سطر
+           3-Inline Block=
+                          -Don't add line break بيلزق الكلمات في بعض مبينزلش سطر
+                          -respect padding, margin, width, height
+                          -respect padding, margine, width, height
+                          - الكلمة على قد المكان
+           4-none= اخفاء العنصر
+   10-visibility= visible اظهار العنصر
+                  hidden بيخفي العنصر بس بيسيب مكانه
+   11-Grouping= لما اجي اغير حاجة بتتغير على الجروب كله
+                .one,
+                .two,
+                .three,
+                .four{ اكتب الحاجات المشتركة فقط}
+                الحاجات المختلفة بكتبها لوحدها
+   12-Nesting= <div> الاب
+                  <p> المحتوى اللي جوا
+   13-width= المقاس محدد ومبيتغيرش نهائي 
+          min-width=الحد الادنى من اول الرقم اللي محدداه الى مالانهاية
+          max-width= بكتبها عشان الرقم اللي انا محدداه ميعديهاش
+          fit-content= هنستخدم ديinline block عشان منستخدمش 
+                                  عشان تحددالمكان على الكلام   
+   14-height= المقاس محدد ومبيتغيرش نهائي 
+          auto
+          min-height=الحد الادنى من اول الرقم اللي محدداه الى مالانهاية
+          max-height= بكتبها عشان الرقم اللي انا محدداه ميعديهاش
+   15-over flow=  معين والكلام كتير هيطلع برا الحيز الموجودwidth, height لو انا كتبت كلام في 
+                visible ظاهر
+                hidden= بيخفي الكلام اللي ملهوش مكان
+                scroll = مش هتخفي الكلام الزايد هتعملي سكرول عشان اشوف المحتوى كله
+                auto= لو الكلام على قد المكان يكتب عادي ,لو الكلام اكبر من المكان يعمل سكرول اوتومتيك
+   16-over-flow-y=  الكلام لو مش على قد المحتوى افقي هيعمل سكرول افقي
+   17-over-flow-x= الكلام لو مش على قد المحتوى رأسي هيعمل سكرول رأسي
+   18-text-shadow : 0 0 0 color= ظلال على الكلام
+                   H-shadow= horosintal shadow
+                   V-shadow= vertical shadow
+                   blur
+المحازاة بتاخد الجملة كلها وتغير مكانها
+   19-text-align:centre; 
+      text-align:right;
+      text-align:left;
+   20-direction: ltr(left to right) اتجاه الصفحة
+                 rtl(right to left)
+   21-img src ......
+   vertical-align:top;
+                  bottom
+                  middle لو عاوزة احط صورة في وسط الكلام
+22-text-decoration: line-through; شرطة على الكلام
+23-transform
+24- text-transform:upper case
+                   lower case
+         css  يفضل التعديل في ال 
+25- letter_spacnig مسافة بين الكلمات
+26-text_indent المساحةالفاضية اللي قبل الكلام
+27-line_hieght التباعد بين اسطر الكلام
+28-word_spacing مسافة بين كل الكلمات كلها اللي في الجملة
+29-white_space:normal الكلام بيبقى جوا اللون او المساحة اللي انا محدداها
+30-white_space:nowrap بتخلي الكلام يطلع برا اللون او المساحة عادي
+31-word_break:break_all لو المحتوى بتاعي كبير وطالع برا المساحة اللي محدداها هعمل ده وبيظبط الدنيا
+32-text-overflow:ellipsis بيحطلي تلت نقاط كدا
+بحط معاها over-flow:hidden
+           white space:nowrap
+33-inheritance بيورث الحاجات اللي مش موجودة ,لكن الموجود مش بيورثه
+34-font الخط
+   font-family: الانواع
+35-font-size حجم الخط
+36-CSS Units: px:pixels
+              em:Time مرة 
+              rem:root time= 100px
+              percentage الكسور 
+              vm:viewport width= المساحة البيضة الكبيرة في الرن
+37-font-style: الستلايلز بتاع الكلام
+38-font-variant: small caps  اصغر من الكتابة الصغيرة
+39-font-weigth: وزن الخط
+        bold
+        normal
+           [Defult Font Size For Web Page is 16px].
+40-mouse cursor:مؤشر الماوس
+41- float= خاصية تقدر تخلي العناصر تعوم في الصفحة
+    float left= زي ما بكتب انجلش من الشمال لليمين
+    float right= لو بكتب عربي
+42-clear= بيعالج لو فيه خطأ او حاجة
+43-calc= content width is 100%
+         5 spaces 1% * 5 =5% from content width
+         95% available space 
+         4 element's width is 94% / 5
+44-opacity= الشفافية 
+            1= اللون كامل
+45-position= -Static (Default)
+             -Relative بتحرك العنصر منغير ما تعمل تغيير للباقي
+                     بيتحرك بناءا على الصفحة الكبيرة 
+             -absolute بيأثر لو عملت ديف جوا الديف
+             -fixed بيتحرك على حسب الصفحة 
+             بيفضل ثابت طول مانت ماشي في الصفحة    
+             -sticky scroll بتفضل مكانها حتى لو كتبت تحتها حاجة
+                          الديف بيفضل فوق على الصفحة
+46-Z-Index:position الطبقات ,لازم تشتغل ب 
+             بيبقى عندي اولوية احط مين قبل مين  
+47- Lists Styling= list style: none مفيش اي حاجة جمب الكلام
+                   list style: ...........
+48- Table Styling=
+49-Pseudo Classes : = كلاسات مزيفة
+   a:hover{color}= بيغير لون اللينك لما اقف على اللينك
+   a:visited {color}=بيغير لون اللينك لما ازورو  
+   p:empty {color,border}= هيغير البراجراف اللي انا محدداه
+   p:focus{color}= لما بروح للتشيك بوكس واقف عليه هاقي اللون اللي انا محدداه اتغير ولما بمشي من عليه اللون بيرجع للطبيعي
+   p:active{color}= لما اضغط على الزرار اللون بيتغير
+50-Pseudo Elements :: = (span) عناصر مزيفة
+   p::first-letter{color,background....}
+   p::first-line{color,background....}
+   p::selection{color,background....} لما بعمل تحديد على حاجة اللون الي انا محدداه بيظهر
+   p::after (content) لازم اكتبها
+            اي حاجة عاوز اعملها بعد المحتوى بتاعي    
+   p::before (content) لازم كتبها
+            اي حاجة عاوزة اعملها قبل المحتوى بتاعي
+***content= counter(name)
+   counter-increment: (name) بحطهافي الكلاس الاساسي
+51-Vendor Prefixes= البادئة للمتصفحات
+                  -webkit-= Google Chrome, Safari, New Opera Version
+                  -moz- (modzela) =Firefox
+                  -ms- (microsoft) =Ie, Edge
+                  -o-= Old version of Opera
+ [CAN I USE] search.
+52-Border Radius= ممكن اعمل دايرة بيها
+                 border-top-left-radius
+                 border-bottom-left-radius
+                 border-bottom-right-radius
+                 border-top-right-radius
+53- Box Shadow= ظلال (box-shadow: 0px 0px 0px 0px color inset;)
+                H-Shadow= horisental shadow
+                V-Shadow= vertical shadow
+                Blur
+                Spread
+                Color
+                Insert
+54- Box Model= ازاي البراوزر بيتعامل مع العناصر 
+55- box-sizing: content-box;
+56- Transition= الانتقال 
+              Transition: duration (sec. ,mile sec.) الوقت اللي هيقضيه من حالة لحالة
+              Transition: Delay  التأخير مطلوب عشان اشوف كل عنصر وهو بيتحرك
+57- Transition= الانتقال 
+              Transition-duration (sec. ,mile sec.) :الوقت اللي هيقضيه من حالة لحالة
+              Transition-Delay (sec., mile sec.):  التأخير مطلوب عشان اشوف كل عنصر وهو بيتحرك
+              Transition-property: (all) بحدد مين اللي ينتقل معايا ومين مينتقلش
+              Transition-timing-function: ease بيبدأ بطيء وبعدين يسرع وبعدين ينتهي بطيء
+              Transition-timing-function: liner بيبدأ بطيء وينتهي بطيء
+              Transition-timing-function: ease-in بيبدأ بداية بطيئة وبعدين يسرع عادي
+              Transition-timing-function: ease-out بيمشي عادي وبعدين النهاية بتكون بطيئة
+***Deflaut: transition: width...s, hight...s;
+58-important Declaration: تصريح ان الحاجة دي مهمة
+                         !important;
+59-Margin Collapse= -only vertical margin collapse
+                    -bigger margin win
+                    -margin collapsing with elements without any thing  between
+                    -nesting doesnot prevent collaping
+60-CSS Variables = المتغيرات   
+                  1-:root{--Name:color...} ,var(--name); لو انا عندي كذا حاجة وعاوزة اعملهم بنفس اللون اعمل كدا
+                  2-full back value= بحط مثلا لون احتيياطي عشان لو حصل اي مشكلة يغير اللون الاحتياطي ده اوتوماتيك
+                                     var(--name, اللون الاحتياطي)
+                  3-local variable = على مستوى الحاجة اللي انا محدداها فقط
+61-Flex Box= بوكس مرن
+            display: flex; لو الكلام تحت بعض في الصندوق بيخليه جمب بعض
+            flex-direction:column; بيخلي الكلام اللي ف المربع عمودي  
+            flex-direction:row; بيخلي الكلام اللي في المربع رأسي
+            flex-direction:row reverse;
+            flex-direction:colomn reverse;
+            flex-wrap:wrap; اي عنصر زيادة هينزل تحت
+            flex-wrap:reverse; ببدل العنصر الزيادة ده ب العناصر الباقية
+            flex-flow:wrap row, column (flex direction + flex wrap) حاجة زي اختصار كدا
+            flex-grow: no; بينمو وبيكبر الحاجة اللي انا محددها (default value=0)
+            flex-shrink: no; المحتوى بيقل في الحجم (default value=1)
+            flex-basis: no; (default value= auto)
+    display: inline-flex
+62-Justify-Content: center=  لو عندي كلمة زيادة وعاوزة اخليها في النص
+                           هيوسطلي الكلمة في النص
+        justify-content: space-around;
+        justify-content:flex-end;
+        Justify-Content: space-between;= calc(width) هيعملي مسافات على حسب ال 
+63- Align Items= محازاةبين العناصر عموديا
+          Align-Items: stretch
+          Align-Items: center هيوسطلي الكلام في النص من فوق
+          Align-Items:flex-end;
+              ***display:flex لازم احط ***
+          Align-Content= بيتعامل مع المحتوى كامل
+          Align-Content:center;
+          Align-Content: flex-end;
+          Align-Content: flex-start;
+          Align-Self= بيخلي العنصر اللي ان محدداه يتحرك في اي مكان
+          align-self:flex-start;
+          align-self:flex-end;
+64-order =order:no  بجيب حاجة مكان حاجة
+65-filters= filter:grayscale(100%); الوان ابيض واسود
+            filter:grayscale(0); ترجع الالوان زي ما كانت
+            filter:blur();
+            filter:invert(); لما اروح عليها بالهوفر بيعكسلي الصورة
+66-Gradients= تدرجات الالوان
+              background-image:linear-gradient(direction= (to right, to left, to top, to bottom, color ...%);
+67-Pointer Events=   بلغي اي حاجة موجودة على العنصر
+                   Pointer Event:none; لغالي لو انا مثلا حاطط لينك لغى عمل اللينك ده
+68-Caret Color= بعمل الوان خاصة بس باللي انا شغال عليه
+69-Grid= شبكات
+        display: grid;
+        grid-template-columns:  ...px; عدد الاعمدة;
+        grid-template-columns: 100px 100px auto;  width هيعملي عمودين نفس البيكسل والباقي هياخد من مساحة ال 
+        grid-template-areas: logo, nav, cont, side, foot;
+        gird-column: no./no.= عشان ممكن اوسع لعنصر (style)
+        gird-row: no./no.= عشان ممكن اوسع لعنصر (style)
+    grid-coloumn-start:
+          => الاختصار grid-column: no./no.
+    grid-coloumn-end:
+        grid-column-end: span(no); يعني الاتنين سوا (start + end)
+ ***atuo is shy = بياخد المساحة اللي تخليه يعيش
+ ***fraction (1,2....fr) is greedy = بياخد باي المساحة كاملة وبيقسمهم عليه
+ ***min(..px), max(..px) [is better] => auto-fill
+  grid-area:(grid row start, grid colomn start, row end, column end) [style].
+        grid-template-columns: minmax(200px 400px);
+        grid-template-rows:  ...px; عدد الصفوف ;
+        grid-template-rows: 100px 100px auto;  width هيعملي صفين نفس البيكسل والباقي هياخد من مساحة ال 
+        Gap=  الفجوة بين الصفوف والاعمدة
+        row-gap: 10px;
+        column-gap: 10px;
+***للإختصار [row(px) column(px)];
+      
+        Justify-Content: center=لو عندي كلمة زيادة وعاوزة اخليها في النص هيوسطلي الكلمة في النص 
+        justify-content: space-around;
+        justify-content:flex-end;
+        Justify-Content: space-between; =calc(width) هيعملي مسافات على حسب ال 63- Align Items=محازاةبين العناصر عموديا Align-Items: stretch Align-Items: center هيوسطلي الكلام في النص من فوق Align-Items:flex-end;
+  ***display:grid لازم احط ***
+        Align-Content=بيتعامل مع المحتوى كامل 
+        Align-Content:center;
+        Align-Content: flex-end;
+        Align-Content: flex-start;
+70-transform (2D)=تحويل العنصر من حالة الى حالة
+              scale-x= العنصر بيتحرك بطريقة افقية
+              scale-y= العنصر بيتحرك بطريقة رأسية
+              transform: scale; للاختصار افقي ورأسي سوا
+ **لو عملت الرقم سالب هيقلب الكلمة**           
+              transform:rotate(2 deg); العنصر بيلف على حسب رقم الديجري
+ *deg=degree*
+ **لو عملت قيمة سالبة الصورة او العنصر هيلف الناحيةالتانية الناحية الشمال**
+              transform: translate( , ); y وناحية البعد x بتقبل قيمتين ناحية البعد 
+              transform:skewx( deg); بتعمل انحراف ناحية الافقي 
+              transform:skewy( deg); انحراف ناحية الرأسي
+ *بالموجب او بالسالب*
+              transform: matrix(scalex( deg), skewy( deg), skewx( deg), scaley( deg), translatex( deg), translatey( deg); 
+         **بكتب القيم بس**
+              transform:orign( , ); المنشأ, بنستخدمها لما نيجي نلف العنصر حوالين بعضه
+              * X-axis
+                    %, key word, left= 0%, center= 50%, right= 100%
+              * Y-axis
+                    %, key word, top= 0%, center= 50%, bottom= 100%
+2D Transform=transform-origin(x, y)
+3D Transform=transform-origin(x, y, z)
+71-transform (3D)=تحويل العنصر من حالة الى حالة
+             transform: translate( , , ); z و ناحية البعد y وناحية البعد x بتقبل قيم ناحية البعد 
+             Perspective Origin= اقدر احدد المنظور
+              *transform-style: preserve-3d;*
+               * X-axis
+                    %, key word, left= 0%, center= 50%, right= 100%
+               * Y-axis
+                    %, key word, top= 0%, center= 50%, bottom= 100%
+               * Z-axis
+                    %, key word, top= 0%, center= 50%, bottom= 100%
+72-Animation= تحريك
+            @KeyFrames: Animation-Name:
+                                     change-color;{
+                               (0%) from{
+                                            }
+                            (100%)  to{
+                                            }
+                                                 }
+                       Animation-Duration:  ..s;
+                       Animation-Iteration-Count: infinte;
+                                           او عدد اللفات المطلوبة                 
+                       Animation-timing-function: linear; الدايرة اللي انا عملاها هتلف ومش هتقف في النص
+                       Animation-timing-function: ease; الدايرة اللي انا عملاها هتلف وهتقف شوية في النص
+                       Animation-direction: reverse; (الدايرة اللي انا عملاها هتلف الناحية التانية (العكس
+                       Animation-direction:alternate; الدايرة اللي انا عملاها هتلف وبعدين ترجع
+                       Animation-direction:alternate-reverse;  الدايرة اللي انا عملاها هتلف وبعدين ترجع بس في الاتجاه المعاكس
+                       Animation-direction:normal;
+                       Animation-delay; 
+                       Animation-fill-mode: forwards; لما يكون عندي ثلاث الوان وبعدين يظهر الثلاث الوان ورا بعض هيثبت اخر لون على الشاشة
+                       Animation-fill-mode: backwards; لما يكون عندي ثلاث الوان وبعدين يظهر الثلاث الوان ورا بعض هيثبت اول لون على الشاشة
+                       Animation-play-state: running; هتفضل تلف الدايرة 
+                       Animation-play-state: paused;  واقف عليها بالماوس الدايرة هتقفhoverلما اعمل 
+73-Reference selectors=
+                       nth-child(n)
+                       nth-last-child(n)
+                       nth-of-type(n) 
+                       nth-last-of-type(n) 
+74-Responsive Designs استجابة التصاميم
+                   @media condition ...{};
+                   @media(min-width: ..px) and (max-width: ..px){};
+75- Media Queries استفسارات الميديا
+                <style madia= "print">
+                link
+       **media اي تنسيقات بحطها برا ال **
+       **IN HTML: <meta name="viewport" content="width=device-width, initial-scale=1.0">**
+76-Global Values= CSSقيم عامة موجودة معايا في جميع خواص ال 
+                  inhert
+                  initial( default value) الخاصية الافتراضية
+                  unset: لو الخاصية مبتتورثش initial لو الخاصية بتتورث وبتعمل عمل ال  inhert بتعمل عمل ال 
+                  revert: ارجع العنصر للوضع الافتراضي
+77-container=IN HTML عشان نبدأ من ربع الصفحة مش من اولها
+***CSS Battle***
+***Frontend Mentor***
+***Learn Git and Git hub***
+***Codepen***
+
+font-size:16px; = font-size:1rem;
+*/
